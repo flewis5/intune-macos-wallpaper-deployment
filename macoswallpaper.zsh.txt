@@ -1,0 +1,20 @@
+#!/bin/zsh
+set -e
+
+IMAGE_URL="https://pitchandcreatecentral.blob.core.windows.net/wallpaper/home-wallpaper.png"
+LOCAL_PATH="$HOME/Library/Company"
+IMAGE_FILE="$LOCAL_PATH/wallpaper.png"
+
+mkdir -p "$LOCAL_PATH"
+curl -L "$IMAGE_URL" -o "$IMAGE_FILE"
+
+osascript <<EOF
+tell application "System Events"
+    set desktopCount to count of desktops
+    repeat with desktopNumber from 1 to desktopCount
+        tell desktop desktopNumber
+            set picture to POSIX file "$IMAGE_FILE"
+        end tell
+    end repeat
+end tell
+EOF
