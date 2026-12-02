@@ -1,7 +1,7 @@
 #!/bin/zsh
 set -e
 
-IMAGE_URL="https://pitchandcreatecentral.blob.core.windows.net/wallpaper/home-wallpaper.png"
+IMAGE_URL="https://.blob.core.windows.net/wallpaper/home-wallpaper.png"
 LOCAL_PATH="$HOME/Library/Company"
 IMAGE_FILE="$LOCAL_PATH/wallpaper.png"
 
