@@ -4,9 +4,9 @@
 
 set -e
 
-# Change this to your own image link. Include a SAS token on the end if the
+# Example link. Replace "contosowallpaper" with your own storage account name.
 # container is not set to anonymous read.
-IMAGE_URL="https://<yourstorageaccount>.blob.core.windows.net/wallpaper/home-wallpaper.png"
+IMAGE_URL="https://contosowallpaper.blob.core.windows.net/wallpaper/home-wallpaper.png"
 
 LOCAL_PATH="$HOME/Library/Company"
 IMAGE_FILE="$LOCAL_PATH/wallpaper.png"

@@ -34,10 +34,10 @@ You need:
 
 ## Step 2: Edit the script
 
-Open `macoswallpaper.sh` and change this line to your own URL:
+Open `macoswallpaper.sh`. The link uses an example storage account called `contosowallpaper`. Replace it with your own storage account name:
 
 ```zsh
-IMAGE_URL="https://<yourstorageaccount>.blob.core.windows.net/wallpaper/home-wallpaper.png"
+IMAGE_URL="https://contosowallpaper.blob.core.windows.net/wallpaper/home-wallpaper.png"
 ```
 
 ## Step 3: (Recommended) Deploy the PPPC profile
